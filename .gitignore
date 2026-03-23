@@ -1,6 +1,4 @@
 __pycache__/
 *.pyc
-.env
-*.env
 azure_openai.env
 .DS_Store
