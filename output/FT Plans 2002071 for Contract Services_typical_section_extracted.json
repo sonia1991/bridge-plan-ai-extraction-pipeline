@@ -1,0 +1,155 @@
+{
+  "fileName": "FT Plans 2002071 for Contract Services.pdf",
+  "bridge_number": "FT Plans 2002071 for Contract Services",
+  "images_metadata_original": [
+    {
+      "page_number": 0,
+      "page_number_human": 1,
+      "image_path": "input/images/FT Plans 2002071 for Contract Services/original/FT Plans 2002071 for Contract Services_page1.png",
+      "width": 1584,
+      "height": 1224,
+      "status": true
+    },
+    {
+      "page_number": 1,
+      "page_number_human": 2,
+      "image_path": "input/images/FT Plans 2002071 for Contract Services/original/FT Plans 2002071 for Contract Services_page2.png",
+      "width": 1584,
+      "height": 1224,
+      "status": true
+    }
+  ],
+  "images_metadata_cropped": [
+    {
+      "page_number": 1,
+      "Selected_Page_Index": 2,
+      "image_path": "input/images/FT Plans 2002071 for Contract Services/cropped/FT Plans 2002071 for Contract Services_typical_section.png",
+      "status": true,
+      "error_message": null,
+      "final_box_px": [
+        115,
+        2,
+        1473,
+        692
+      ]
+    }
+  ],
+  "extracted_results": [
+    {
+      "DK_W": [
+        {
+          "Value": "42'-4\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "DK_THK": [
+        {
+          "Value": "8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_L": [
+        {
+          "Value": "3'-2\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_R": [
+        {
+          "Value": "3'-2\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_SPA": [
+        {
+          "Value": "@ 9'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_BM": [
+        {
+          "Value": "5",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_TYP": [
+        {
+          "Value": "Prestressed Conc. Bulb-Tee Beam Type BT 42 x 49 (Typ.)",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_L": [
+        {
+          "Value": "7'-8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_R": [
+        {
+          "Value": "7'-8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_L": [
+        {
+          "Value": "12'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_R": [
+        {
+          "Value": "12'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_LANE": [
+        {
+          "Value": "2",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SWD_W_L": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "SWD_W_R": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "CLR_RDWY_W": [
+        {
+          "Value": "39'-4\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_TYP": [
+        {
+          "Value": "Concrete Bridge Railing, Type FC (Typ.)",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_W": [
+        {
+          "Value": "1'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SC_L": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SC_R": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ]
+    }
+  ]
+}

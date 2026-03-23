@@ -1,0 +1,147 @@
+{
+  "fileName": "FT PlansXsect 9680560 for Contract Services.pdf",
+  "bridge_number": "FT PlansXsect 9680560 for Contract Services",
+  "images_metadata_original": [
+    {
+      "page_number": 0,
+      "page_number_human": 1,
+      "image_path": "input/images/FT PlansXsect 9680560 for Contract Services/original/FT PlansXsect 9680560 for Contract Services_page1.png",
+      "width": 2016,
+      "height": 1224,
+      "status": true
+    }
+  ],
+  "images_metadata_cropped": [
+    {
+      "page_number": 0,
+      "Selected_Page_Index": 1,
+      "image_path": "input/images/FT PlansXsect 9680560 for Contract Services/cropped/FT PlansXsect 9680560 for Contract Services_typical_section.png",
+      "status": true,
+      "error_message": null,
+      "final_box_px": [
+        287,
+        598,
+        1729,
+        1223
+      ]
+    }
+  ],
+  "extracted_results": [
+    {
+      "DK_W": [
+        {
+          "Value": "31'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "DK_THK": [
+        {
+          "Value": "8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_L": [
+        {
+          "Value": "3'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_R": [
+        {
+          "Value": "3'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_SPA": [
+        {
+          "Value": "8'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_BM": [
+        {
+          "Value": "4",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_TYP": [
+        {
+          "Value": "Prestressed Concrete Bulb-Tee Beam Type BT 54 x 61 (Typ.)",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_L": [
+        {
+          "Value": "3'-4\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_R": [
+        {
+          "Value": "3'-4\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_L": [
+        {
+          "Value": "11'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_R": [
+        {
+          "Value": "11'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_LANE": [
+        {
+          "Value": "2",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SWD_W_L": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "SWD_W_R": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "CLR_RDWY_W": [
+        {
+          "Value": "28'-8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_TYP": [
+        {
+          "Value": "Modified Bridge Rail Type PF-1",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_W": [
+        {
+          "Value": "1'-0\"",
+          "ConfidenceLevel": "medium"
+        }
+      ],
+      "SC_L": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SC_R": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ]
+    }
+  ]
+}

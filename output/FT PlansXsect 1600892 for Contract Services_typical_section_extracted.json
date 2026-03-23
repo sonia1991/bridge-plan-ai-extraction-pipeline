@@ -1,0 +1,147 @@
+{
+  "fileName": "FT PlansXsect 1600892 for Contract Services.pdf",
+  "bridge_number": "FT PlansXsect 1600892 for Contract Services",
+  "images_metadata_original": [
+    {
+      "page_number": 0,
+      "page_number_human": 1,
+      "image_path": "input/images/FT PlansXsect 1600892 for Contract Services/original/FT PlansXsect 1600892 for Contract Services_page1.png",
+      "width": 2016,
+      "height": 1224,
+      "status": true
+    }
+  ],
+  "images_metadata_cropped": [
+    {
+      "page_number": 0,
+      "Selected_Page_Index": 1,
+      "image_path": "input/images/FT PlansXsect 1600892 for Contract Services/cropped/FT PlansXsect 1600892 for Contract Services_typical_section.png",
+      "status": true,
+      "error_message": null,
+      "final_box_px": [
+        116,
+        776,
+        1895,
+        1223
+      ]
+    }
+  ],
+  "extracted_results": [
+    {
+      "DK_W": [
+        {
+          "Value": "31'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "DK_THK": [
+        {
+          "Value": "8\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_L": [
+        {
+          "Value": "2'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "OH_R": [
+        {
+          "Value": "2'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_SPA": [
+        {
+          "Value": "6'-6\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_BM": [
+        {
+          "Value": "5",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "BM_TYP": [
+        {
+          "Value": "Hybrid Bulb-Tee Beam Type BT 36 x 49",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_L": [
+        {
+          "Value": "4'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SHLD_W_R": [
+        {
+          "Value": "4'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_L": [
+        {
+          "Value": "10'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "LANE_W_R": [
+        {
+          "Value": "10'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "N_LANE": [
+        {
+          "Value": "2",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SWD_W_L": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "SWD_W_R": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "CLR_RDWY_W": [
+        {
+          "Value": "28'-0\"",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_TYP": [
+        {
+          "Value": "Concrete Bridge Railing, FC",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "RAIL_W": [
+        {
+          "Value": "Not Found",
+          "ConfidenceLevel": "low"
+        }
+      ],
+      "SC_L": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ],
+      "SC_R": [
+        {
+          "Value": "2%",
+          "ConfidenceLevel": "high"
+        }
+      ]
+    }
+  ]
+}
